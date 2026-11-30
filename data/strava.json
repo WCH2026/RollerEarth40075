@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T20:35:08.134Z",
+  "generated_at": "2026-11-30T03:27:58.194Z",
   "source": "strava",
   "sport_types": [
     "InlineSkate"
@@ -15,10 +15,10 @@
   },
   "totals": {
     "last_4_weeks": {
-      "count": 21,
-      "distance_m": 1074067,
-      "moving_time_s": 250134,
-      "elevation_m": 956
+      "count": 20,
+      "distance_m": 1038133,
+      "moving_time_s": 241919,
+      "elevation_m": 927
     },
     "year_to_date": {
       "count": 114,
@@ -52,13 +52,6 @@
     "last_skate_date": "2026-11-28"
   },
   "weekly": [
-    {
-      "week_start": "2026-08-10",
-      "count": 3,
-      "distance_m": 165914,
-      "moving_time_s": 40060,
-      "elevation_m": 194
-    },
     {
       "week_start": "2026-08-17",
       "count": 3,
@@ -163,6 +156,13 @@
       "distance_m": 208867,
       "moving_time_s": 47840,
       "elevation_m": 162
+    },
+    {
+      "week_start": "2026-11-30",
+      "count": 0,
+      "distance_m": 0,
+      "moving_time_s": 0,
+      "elevation_m": 0
     }
   ],
   "records": {
