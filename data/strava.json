@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T06:51:08.079Z",
+  "generated_at": "2026-12-04T17:01:55.617Z",
   "source": "strava",
   "sport_types": [
     "InlineSkate"
@@ -15,41 +15,41 @@
   },
   "totals": {
     "last_4_weeks": {
-      "count": 20,
-      "distance_m": 1046967,
-      "moving_time_s": 247156,
-      "elevation_m": 942
+      "count": 21,
+      "distance_m": 1109168,
+      "moving_time_s": 260897,
+      "elevation_m": 986
     },
     "year_to_date": {
-      "count": 117,
-      "distance_m": 6755336,
-      "moving_time_s": 1705723,
-      "elevation_m": 9112
+      "count": 118,
+      "distance_m": 6817536,
+      "moving_time_s": 1719464,
+      "elevation_m": 9157
     },
     "last_12_months": {
-      "count": 121,
-      "distance_m": 7069597,
-      "moving_time_s": 1784168,
-      "elevation_m": 9591
+      "count": 122,
+      "distance_m": 7131798,
+      "moving_time_s": 1797909,
+      "elevation_m": 9635
     },
     "by_sport_type": {
       "InlineSkate": {
-        "count": 121,
-        "distance_m": 7069597,
-        "moving_time_s": 1784168,
-        "elevation_m": 9591
+        "count": 122,
+        "distance_m": 7131798,
+        "moving_time_s": 1797909,
+        "elevation_m": 9635
       }
     }
   },
   "journey": {
     "start_date": "2026-10-06",
     "goal_km": 40075,
-    "count": 43,
-    "distance_m": 2398130,
-    "moving_time_s": 574448,
-    "elevation_m": 2380,
-    "skate_days": 34,
-    "last_skate_date": "2026-12-03"
+    "count": 44,
+    "distance_m": 2460331,
+    "moving_time_s": 588189,
+    "elevation_m": 2424,
+    "skate_days": 35,
+    "last_skate_date": "2026-12-04"
   },
   "weekly": [
     {
@@ -159,10 +159,10 @@
     },
     {
       "week_start": "2026-11-30",
-      "count": 3,
-      "distance_m": 181033,
-      "moving_time_s": 44639,
-      "elevation_m": 151
+      "count": 4,
+      "distance_m": 243233,
+      "moving_time_s": 58380,
+      "elevation_m": 195
     }
   ],
   "records": {
@@ -199,6 +199,21 @@
   },
   "recent": [
     {
+      "id": 21225117991,
+      "name": "🌍 ROLLER EARTH 40 075 — DAY 35 | EVENING SKATE | 62.20 KM 🔥",
+      "sport_type": "InlineSkate",
+      "date": "2026-12-04",
+      "distance_m": 62201,
+      "moving_time_s": 13741,
+      "elapsed_time_s": 15017,
+      "elevation_m": 44,
+      "avg_speed_kmh": 16.3,
+      "max_speed_kmh": 48.87,
+      "kudos": 17,
+      "polyline": "qa}FaoeyRKXlA{ABn@|BLtF]FtChC|L|A~CvFjW?bD|AxEf@|HdApFvC`b@QtHcApAHxKOwIPsBp@WFcKeCe^qBeQcBcGCyC_IsZuC_NOeIuJgXeAsDa@yGaBkCiA{DK_DaCsLmCkJ]iKiAiEOqEuAyF]{E_@s@sAGeA}@aAwJ}G}Gc@yCViFx@gAxBa@Lg@_AsFmC{GwS}u@D{G_A_EVaDa@}CyDcKaIyZqBqEiE}TaAkCoCkCy@oC~HgDsDeNBoD}C_Oi@aJb@qDo@aCg@cY{@oBaDiCz@yAhD_D?sDuAyIZgAjA}@a@yB_G}AhEcMdC}Ll@o@`Zk~@tByHBaIkA{W|IaYp@eEm@kHgCuEqCmBcEoAeXeAw]_LcHmBy@FMm@mAg@kIcBy@s@om@{Rii@yPcCo@IR_FeC{}@}XgD_CgHsB_K{@kGf@{EtBwC|CcFjNiDxIcP_Fi@JuMna@iBxAo@nBhBtCeAjHq@ZNX_HfRqArAwC\\o@dBh@lDbF~GVhFYzEaGbSeCHa@xD{@PoKQ{B_D_ABsG~Cq[vJuRrDeErCuKzCiI`FfA^{CXmCzAcCfEsAjJ@pCmAzBHxBoGpSAdA_DhHoA`JGg@x@oBNiDz@iCfAw@BmA|AyCDmBrEwOGoBnAeCI}BnAaJ`CsExPaK|KyCfEwCpRqD~ZqJxGcDdAA~BbDjBSnH^ZKj@eEdC?xFqR^oEcAeIyEcHVkFfBRbCqAxCkHrDcK`AmHeAmCc@B|@iCzA_A|Meb@VQzPbF~CaIhEkM|B_DjEiChIiApLjA|FdBjDzBtqApa@~@\\A^`@Obg@bPPSd@h@pa@|M~LpDdAA|GzCvVvHl@Qj@t@hEnAjIVpAf@`@[fJZhEhAvDrDpArCn@rEM~DeKj]nAfV@fC_@HXn@I~BqEdQiBfDqT`r@yChN}DhLjGjBL|BaB`CrApIC~DaFhFpCdBnA~B@rM\\h@BfGp@lE_@zDLrDzDxTIrCtDpNcIjD|@xCfDnDnAxDdDdRjB|Df@~D`HlSAzAx@v@rCxJMnF|@|C@|H`Ttv@dClGx@nF{DnBg@hCZfFt@fBtF~EbAzJ`A|@rBVd@bGvAlGJ|DlA~EPlIpC~JdC~Pz@nD|BzD\\dHvEbOrF`Og@fBqE`@",
+      "url": "https://www.strava.com/activities/21225117991"
+    },
+    {
       "id": 21214413674,
       "name": "🌍 ROLLER EARTH 40 075 — DAY 34 | EVENING SKATE WITH MY FRIEND D Hui D Hui | 60.07 KM 🔥",
       "sport_type": "InlineSkate",
@@ -209,7 +224,7 @@
       "elevation_m": 38,
       "avg_speed_kmh": 13.95,
       "max_speed_kmh": 49.22,
-      "kudos": 35,
+      "kudos": 40,
       "polyline": "_~|F_peyRhBh@vEm@PlDpCjMlA~BfBtKtCjJBbElBhGNlFnAvGd@rKo@gLcAoF[gGiBmGEiDsD{N_AuGsAaCGoCeCcJK_HcDsJy@y@yA}GmAwB_BaMkAaBy@oCeDgSeCkIy@_O_A}BEkDaBsHScEYw@iC}@yAyJe@_AcFeE_@eAa@mFf@mClAaArAMH{@o@uEuD{JkRyr@UgBPeE{@wDJsFaNyb@s@}EmBeE{DyS_ByDqC_Dk@sB~GiCZm@o@qDoBmFU}GiDuQMcE^eD{@eGYgVoAaCkCqB~EoGAaDqAaIXkAx@s@JcBw@y@wEwA`EoLfBmJzYq|@`DcMf@kJwAkTb@_FSKdAkAxHuVLqDo@sEcCqEwFkDcGq@eSo@{JqCmjAw^aAc@J_@S\\oBg@ujBol@mOaFyF_DsHyB{Kw@yFl@qEvBoCxCyExKu@rD_CxFiPeFq@p@iMt`@qBrBg@vAlB`CElBiAxEkBtE}EtMwAhAwB]o@tBElBb@tAhD`Et@tB\\jFe@hF}FbRyBHi@tDm@LyD_@yELwByCeAIuGdDgT~GqQjDqGdBuCtBwLnDiOxIeB|AiAvCuAlJF~BmA`C[tE}BrGgAbG}D~JkAdH@bB]DHuAj@c@OmAp@oDvEkLn@eEhDyKKyAtAeDIqBr@cCn@}GxBkDrPuJ|K_D~DoC|GoBtM_CtY{IhE{Bx@ArBzClEOnE\\n@O^wDbCOfGsRXkGiAuGkE{FKmCt@cBtBIxAaAhDyJdDqHbAaIeByBp@_CfByAlM}`@Z]h@DrOxEhCqGzFgP`DkDtF_CdIYdI~@tGnBpD~B|KpDvzA~e@|jB`l@pFxAnDZnGErIn@rEtAvA`AjD~Ff@rHo@vD_JlYlAdX]zH_BtHa[b_ADl@kA|B{A~I_@JqCjJhGlBHdB{AtCnA`I?bEwCrD_@G_@fAlDzCh@~A`@lVhAfFIn@e@?D`Hp@pGfCdLAjDjDvMm@r@oGlC~@rC`C~BpBtFnCbPbCbGz@fFzMfb@QbFbAxDUzEV`BtDhMd@dDpC~G~AfH]P^HnArDC\\YCv@r@hDrL~@~A|@rFMd@sBR_A`Ae@|D\\pDr@zAlFzEz@rDHdEdA|@zBbA\\rE`BnHFdDlAlFJrHzCbL~BhPpA|EfBrC^fGdA~DfChIxFrOIxA]LcEb@",
       "url": "https://www.strava.com/activities/21214413674"
     },
@@ -224,7 +239,7 @@
       "elevation_m": 58,
       "avg_speed_kmh": 14.14,
       "max_speed_kmh": 43.56,
-      "kudos": 38,
+      "kudos": 39,
       "polyline": "y}|FqoeyR~@Rr@jFdB[dC[UuHW}AqEyKwAoGkAoBy@cDe@gHoAeBwAaEsCkR_CaI_AoOoCAG^d@IVr@RSqAiFb@KQ~@r@lA`@?GsDmBoJoCmZgBeBh@cD[mCk@mAuAcAaAqH_CgF{BqIe@Uf@AuPul@H{GaAuDJeG_BgFTJTmBG_EjCc@yC\\_C{Ok@eF?{AgCuHkEqKaAuEy@?_C}ErA{Bk@sBXQY@pDgAuDpAnDkAqDdADy@kDmM?{DaCkKy@uHMqDb@kDw@wEOyTq@gCmEwCtFuFDyDQaCmAsC`@cCpAiAc@yB}FcBbE}LrCwKGk@l@q@zY}}@bBiIT}HkA{WfJmYf@wEaAuHyCmEcDmBcDo@qWcAw`EcpAmYmJyCyBuI_CuIk@eEPuFnBcDtCkF|LwDjLuP}Ee@^yMza@wAz@u@vB`BzA?|C_HpTqCfFyAh@eB]e@pDNpAhExFlA~G_@rGeGrRcCD_@tDa@RcH_@wBRcC_Du@CaHbDi[tJ}HbAsHpB_EpCcL|CiPtJeCfEwAnJDfCmAbCBtBeFhR_EhKqAlKdAsJnE{Kj@aErDwLAuBlAwBEeCtAyJ~BaEhOoII]rMiDvDoCrHqBjIgA~WwIx@BzEyB`BiAz@GxBhDzHIpBX^O`@{DjCG|FyRZwFcA{GsEoGEsCp@iB`@Pa@WhBRzA}@vCqG~DgL|@uEAgCcB}A|@iCxAs@xMab@hAKnOvEt@aBE{@t@_@lAoFrEsKzCcDtEuB~Ek@jDHbkBlk@xg@bQZf@t@GrzAfe@xUt@fDj@nEfCzC|Er@~E]zF{IjWYzBpAvVm@tKoArFwYv}@g@V?rAu@tAuApHeE`M`GbBTvBcB`CrAdJCtD_BnBuAd@i@xA~CzB|@hB`@xWp@jE]tDPlDtD`TGbDrDvNcIlD`AnCvBpBdBrDnDfSzBhFb@vDbNbc@RxBUhC`A|D?jHzXpaAb@lDwCv@_AbCQpBb@bDh@vArElDp@jA|@dJjA~@~ATPh@T~DtB~Nx@pCb@dLlCnJfCvPjAtE~AvBb@|GjAfErChJlAdC^BOh@dCbGDpHrCfNtA|Bl@tE`EfPFtD|A`Fb@hHhAhGl@vLs@wLiAiGa@_HaBoFAaD_E_Pw@qFwAeCe@gEcB_GMkD}G\\mCl@",
       "url": "https://www.strava.com/activities/21202417688"
     },
@@ -362,21 +377,6 @@
       "kudos": 33,
       "polyline": "az|FeoeyR`E_@LOJ`DpB~I@|@lBnDhBlLvCrKFhDNHfAlFZ|BCfBhApGl@zKjBzQOvKa@b@]rBKzFX\\CfA[uCBgEP}Bp@[H}IgBcRe@yLoAoGBuBi@mEuAsE@iCuDmOeAeHoAcBg@qDgAsDg@qDI_GqE_McB{G_AyAcAkDc@eH{AwBuA}E_BwIg@cFqCsJUsJeAoEMuDaBgHc@kFU[kAGq@k@m@yBP}@q@eBWsB]o@kAk@iCaCk@mAYkB?oD~@oCvCy@WcDkAwCgCiIuI_\\mBiG_@a@CoAoCeJMmATOOg@PiCSqBq@aBPyEkCyJ{@oAcGmSiAcGgCiGiA{IwAaGaBqDaCcC}@{ClHkCNYiAeGaBiE?cEu@aFqAgEq@kGIiDh@oD}@gE@{DU{ANsBKgJa@wAoAyAeGqDmK}EeClE_A~@}Ap@cBE{IeCwDiBoJwCWm@si@aQiDRw@`CgA~BkBg@a@h@]Dk@MQe@_@l@y@@}DuAIW}GwAeA|BeAVqC}@CYoEgAcCwAuBi@oCr@}AEaJiCkGkCg@BeAeAoLaEQe@l@wCy@FsAe@mAqAgGgBuCQJMm@^@~Aw@qAjAc@dAd@pDJlDbApArAbCl@i@jCP`@vF|B`EfA|@~@vDnAfN`ExA?rCk@hBh@t@p@vF~A`@t@lDn@t@UdAgC~CjArAX|BTbB|@bANNm@BPlBh@Fu@jCn@rBgGhDUlj@fQ@^ZP`IfC|BnA`LhDxBB|Aq@vDoGfAbAlPtHrB~B\\dBCdIf@lFGpDr@zDa@`Ep@hK~AtFp@hE?xDvB`Hl@dDC|@r@vBGl@eAv@Gf@pBjEx@PZb@j@fDfCdHjAtBDx@jB~EOHVGLT@bB\\hEl@hCf@vGdA|DQrG@v@pAlFQ|C~@tDAnHxJ~]JxAzCfJd@t@B~@~BbJtAfCdAzFMd@gABaA\\o@~@]pBTlE|@`CjEfDb@t@NpBf@dAIvA^rB`Al@lAL`@`@ZvE~ApHHpDj@lA^bC@nFT|BvCzKdClPtAhF[Tt@hBxCtOlAJrAvFl@l@t@vCvBjFTzA[hAuEn@mAOk@a@yDp@ZZQB_@O",
       "url": "https://www.strava.com/activities/21029184677"
-    },
-    {
-      "id": 21020229645,
-      "name": "🌍 ROLLER EARTH 40 075 — DAY 25 | EVENING SKATE | 46.81 KM 🔥",
-      "sport_type": "InlineSkate",
-      "date": "2026-11-17",
-      "distance_m": 46814,
-      "moving_time_s": 11150,
-      "elapsed_time_s": 14344,
-      "elevation_m": 71,
-      "avg_speed_kmh": 15.11,
-      "max_speed_kmh": 57.78,
-      "kudos": 34,
-      "polyline": "{z|FyneyRdFo@FfDpCzMtArBh@pEfExPLbE~AxFXtFxEtg@e@bTRhKe@jKTf]u@dB@z@vBrDlGfB^r@WjBaFzEsApDN~KjAlH_@bDLj@t@X{Bv@z@hHt@LzM{CfToI~N}IrGoFlEqFvC{Ah@FxJ~Nj@N^iAa@z@VWsIrEw@vAvBbAxDtCw@|A_@lDh@|HpAxCzBpCfEhBzMpIWvAiDnEwBhDaNaHwB_@_CoBoHeBoOcAaD|L@pAxBnChKpCjH|FlLdGuChGcBe@yCx@LbDnA|@mAdBoB}@eGLaAy@kCa@IaA}@a@dAVPnA`CVvAjAV_@rC?tD|@rJkP@cAyLuFkGiFsKmDgBiBDZq@Q`@yE~BmI`@U[LwAnGm@dAiAvHCy@bF}QrKd@~HzAlC|@tAzAvBX^|@{@Iy@r@bBcBvAp@wBz@pDWjIhEhHcMiToMkDuFu@sDIcDrA_HwDuCoAQc@s@nBgCbC}A|AORi@u@GyI}Mo@OkCrAoFvGmJjHmLvG}IvDgJxCgNjDk@QmEbAaFViH{@y@k@[}Ab@qArAc@AyKa@iDTUa@a@mAkFh@}Bc@gExAkF^mHoAyGcEuHq]g[hB}Ah@S\\T|@q@vJQ~@{Bz@k@pId@zDHFgAfCo@dAy@T{@X@b@bDfECjB{ALo@[sABqENsBp@g@NaG]mHwBmYgAoGWmFgBsGGqDwDcO{@cGqAyBoCwMMaI_F{LsAaGoAScBiIoA[^BXi@oAoFT]uDcQc@{EsCkJ[oKkAaEGmDeB}Hc@kFoDsAQmFc@c@IaB{FoFs@mBSkEb@uC~@{@|Bk@{@yFiDcJeSkt@HmG_A{DH{F_N{b@u@wE{A_CkCsPa@eBsBiFqCwCy@mCbIkDwDcNHiD_CkKw@}GQ_E`@kDu@iECwJNxJn@pD]fDLnEt@|GlAlDt@`FI|CnDhN{HxDx@nC`CzBbAzBzAdFhB|L`C~Fh@|DfH~UvAvCjBnHOvE`AbEAdHnQho@V~BzDnJh@bEzCvFZrC]|BvAvBj@~BrBxW`BnHDlDlArEd@zKfCzIhC`QpBbGMlAzCzOtAZnArFn@n@~DfMKrA[NeEf@eGe@NnAK]",
-      "url": "https://www.strava.com/activities/21020229645"
     }
   ]
 }
