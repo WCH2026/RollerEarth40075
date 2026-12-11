@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T10:27:15.758Z",
+  "generated_at": "2026-12-11T05:54:21.096Z",
   "source": "strava",
   "sport_types": [
     "InlineSkate"
@@ -15,10 +15,10 @@
   },
   "totals": {
     "last_4_weeks": {
-      "count": 20,
-      "distance_m": 1077111,
-      "moving_time_s": 253246,
-      "elevation_m": 866
+      "count": 19,
+      "distance_m": 1015154,
+      "moving_time_s": 238673,
+      "elevation_m": 835
     },
     "year_to_date": {
       "count": 121,
@@ -209,7 +209,7 @@
       "elevation_m": 34,
       "avg_speed_kmh": 16.16,
       "max_speed_kmh": 47.87,
-      "kudos": 18,
+      "kudos": 35,
       "polyline": "q`}FkneyR`Aq@hBd@pFm@HvClCnMxAnCn@~EbEhPHtDtAjEj@lIbAfFtC~a@SxHq@TIx@HjKS}ACeFPyBr@[N}IoC}_@oAiHScFkBmGGuDiFsVyAqCqC{M[kJoEsK{AuG_C}Fg@wHoA{AyA{EgCaQ}CcMQuHiAmEGqD}A_H_@_FsB{@aAy@gA{JwFaFg@uAa@kE^{C`AmAnBWJY{@{FeCgG}DeO[OgDqNLm@m@a@gGuTLaG_AoEHeFiMia@mAmGgCwG_BoLeBqFsDsEaA}C~HiDu@}@DgB_CmH@eE_CeKw@eHKuD\\aDq@oE@kKO`AUqLu@oBgDmCbFqF@_EsAsIhBgCc@sBoEcAo@a@xDmKzAgI`AgDh\\wbAhAqGNsFsAyWX}BdByDtFmQl@yCk@mG}DaHuE}BuDe@oTo@_IyBifCmx@qe@oNad@_OuDaCsBW{CsAmKcAcI|@kDpBkC`DiKxXaPaF_@?c@`AiKx\\gAfCwAx@q@tBlBxBQdDaAtDOSmHdT_BhA{BJm@hBb@tDzDxE`A`I_@rE}FxR}BDg@tDm@TgGc@_DRkBaD}@I}B|AwNlFeCZeMdEqQfDaCvBoN~DiPvJeAbA}@tCoAxIBbDiAxAAhCiEfPc@u@DvBq@lCgCnFqAdIEnAFqApAqIbEyJ`FqRIoBnAyBA_Dl@gBd@sFpB{D|PeKfLaDfEuCfRoD|ZoJdHiD|@?zB~CtCKhG^`@O\\yDnCQ`GaSVgF_AmGwDyEm@cEbA_EW~@jBPzB{A`IwSdAkIkBuBz@eCxAy@|Mcb@d@QlPxEz@kCxB_F?{@hFmL|CyCrEiBbGc@jJz@|HzB~CxB`cEtqAnVvHfX~@~Ct@lC|AvD`Gj@bD@nD{CnLwFfQrApWKtFaBxIiBlFa@LBp@eV`v@g@\\Dz@aA|Bk@bEiFnOhB\\`DlALxBcBvBtA~ICvDu@t@j@VaB`@wBzBfDxB|@|B`@xWt@pDe@pDFzBlAxLv@|@t@zEEnDtDrN}HrDx@rC`EdF~ApFjBjM|BlFj@~DlJ`ZrBlHEzF`ArDAhH~X~aAIlDiBj@gAtCTbGr@`BtF`FhA|JnDxAZpEfBjIFbDbAtDZ~J|ClL~B~OrA|ExArBh@pH`GzPbElMa@bBsEb@kBg@",
       "url": "https://www.strava.com/activities/21292370282"
     },
@@ -239,7 +239,7 @@
       "elevation_m": 44,
       "avg_speed_kmh": 15.73,
       "max_speed_kmh": 53.33,
-      "kudos": 55,
+      "kudos": 56,
       "polyline": "y}|FqoeyRzAVhF_@FnCdDzNdAbBzFjXEzB`B|FjB`PvClb@Y|G{@vALtKkC~AkOOKpAqMo@w@`@oAlCeKBg@l@_BRmApAfM`LbPfOhDrGhAzISdG}A~E\\zDa@lCZnAg@q@`A|Bt@bFN~MwA\\c@fBtAnB`Gr@nGOvQqDzM_EpKqEtNuIhIcHdDiEnC}Av@TvIvNv@a@s@tALmAi@|B_F|Aw@nAtBdAvDtCeA~Gj@jHzDnGxTjMC`AiD`FwAZE`AeAzAcNiHoBW{BmBsIqBeNyAmDpM?bBzB|BtKvDhGzE`FbBdFtD_D~F{Am@{Cz@FbDrA`AgA`BaD{@fD`AWClDkEfFoKwLmG_K}GUG]lBuA}C{HaDd@sErCsJxLx@bKzB|BlBnEhAlKzF`DwD~DcGeUgNyDcGq@yH~@{GmHyEp@{ApBq@h@V`DqDyAk@aI}Lk@QyBhAiGlHkIlGcKbGqLfF}QjFsGr@oAv@iKn@kG_Am@g@[eB`@iAlAa@FcC@kG{BiMf@uCi@aE`BaGVaGwAyFLq@qD}GqFqF{VgT~AaBrAA\\k@nKOzBeDjKJ|A^p@CVuAzMBrB_BKuKfAmBIaMcCu[oB{PyA_FGqD{DiOy@_GaFuQSmIcFwLqEsOc@}G_BcCiA{DoCqQiCgJ_@mKiAkEMgEaBiHUcE{Bw@y@s@U_Fg@q@MuByFcFm@gBYeE\\aCp@gArCs@_AcGwCwHsSmu@FwG_AgELaFiEaMuFgRsAoH}BoFyCsQaB_EuC_Dy@eC|HyDsDgNHcDeDcPa@{H`@qDm@kDEiLKdAQ}B?sCX]s@}DuGcGmMyFuDhGcBr@mBAqLkDcQsHeg@{OuCNiCtGkBq@c@p@wA_AWt@o@FuNqE}@zBw@ZsCo@Ui@\\IdBzAt@AdBsCzMxEvAy@InAdAAjAyApBx@vBmGdDMbj@jQHf@jOrFbKnCzBEpAk@rDiGhAlAbRxIdAbBn@tWwBxAdDhB]pENhErDtS?|DhDnM{HtD~@vCbC|BnAxCjDpRvCfGJ~ClFzPSd@b@NbBlEtCzJOvEbA~D?rH~X|aANbDgCn@_AtBHnG|@|BpF~EbAxJtDtA`@pF`BhHFnDhAnEZ|JpC|JjCpQnAxDYj@lCjMh@d@TnClABtAfGn@n@`EnMWxAaFj@cDM",
       "url": "https://www.strava.com/activities/21232538569"
     },
