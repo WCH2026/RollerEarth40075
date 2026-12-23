@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T21:29:42.154Z",
+  "generated_at": "2026-12-23T02:25:05.992Z",
   "source": "strava",
   "sport_types": [
     "InlineSkate"
@@ -15,10 +15,10 @@
   },
   "totals": {
     "last_4_weeks": {
-      "count": 17,
-      "distance_m": 1012548,
-      "moving_time_s": 236250,
-      "elevation_m": 822
+      "count": 16,
+      "distance_m": 981985,
+      "moving_time_s": 229258,
+      "elevation_m": 799
     },
     "year_to_date": {
       "count": 127,
