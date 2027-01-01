@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T23:39:21.010Z",
+  "generated_at": "2027-01-01T06:59:13.777Z",
   "source": "strava",
   "sport_types": [
     "InlineSkate"
@@ -21,23 +21,23 @@
       "elevation_m": 617
     },
     "year_to_date": {
+      "count": 0,
+      "distance_m": 0,
+      "moving_time_s": 0,
+      "elevation_m": 0
+    },
+    "last_12_months": {
       "count": 128,
       "distance_m": 7424820,
       "moving_time_s": 1862060,
       "elevation_m": 9729
     },
-    "last_12_months": {
-      "count": 129,
-      "distance_m": 7491834,
-      "moving_time_s": 1877421,
-      "elevation_m": 9839
-    },
     "by_sport_type": {
       "InlineSkate": {
-        "count": 129,
-        "distance_m": 7491834,
-        "moving_time_s": 1877421,
-        "elevation_m": 9839
+        "count": 128,
+        "distance_m": 7424820,
+        "moving_time_s": 1862060,
+        "elevation_m": 9729
       }
     }
   },
